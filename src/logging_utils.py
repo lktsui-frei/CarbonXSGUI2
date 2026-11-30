@@ -20,7 +20,8 @@ def get_log_directory():
     Returns:
         str: Path to the logs directory
     """
-    log_dir = os.path.join(os.path.dirname(__file__), 'logs')
+    project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    log_dir = os.path.join(project_root, 'logs')
     if not os.path.exists(log_dir):
         os.makedirs(log_dir)
     return log_dir

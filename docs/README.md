@@ -10,7 +10,7 @@ CarbonXS GUI brings the structural refinement model originally developed in Fort
 
 ### Key Features
 
-- **Pure-Python Physics & Fitting Engine:** Implements the full 1-layer and 2-layer CarbonXS scattering model in [carbonxs_core.py](../carbonxs_core.py) and bounded Trust Region Reflective least-squares fitting in [carbonxs_fit.py](../carbonxs_fit.py).
+- **Pure-Python Physics & Fitting Engine:** Implements the full 1-layer and 2-layer CarbonXS scattering model in [carbonxs_core.py](../src/carbonxs_core.py) and bounded Trust Region Reflective least-squares fitting in [carbonxs_fit.py](../src/carbonxs_fit.py).
 - **No Dataset Size Limit:** Removed the legacy 3,000-point Fortran array cap — load and fit high-resolution XRD scans directly.
 - **Interactive Pattern & Live Progress Plots:** View the diffraction pattern alongside the calculated fit, background curve, residual difference plot, previous fit comparison, optional log/linear Y-axis scaling, axis locking, and a live log-scale **Fitting Progress** loss curve.
 - **Fit Results Summary & Diagnostics:** Automatically displays final vs. initial values, estimated standard deviations (ESDs), reduced $\chi^2$, and crystallite stack height $L_c \pm \sigma_{L_c}$ upon fit completion, with full correlation matrices written to `carbon.out`.

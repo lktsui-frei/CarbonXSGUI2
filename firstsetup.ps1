@@ -53,7 +53,7 @@ try {
         Write-Host ""
         
         # Launch the GUI
-        uv run python CarbonXS_GUI.py
+        uv run python src\CarbonXS_GUI.py
     } else {
         Write-Host ""
         Write-Host "ERROR: Installation verification failed" -ForegroundColor Red

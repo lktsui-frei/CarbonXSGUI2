@@ -19,4 +19,4 @@ if [ ! -d ".venv" ]; then
 fi
 
 echo "Launching CarbonXS GUI..."
-uv run python CarbonXS_GUI.py
+uv run python src/CarbonXS_GUI.py

@@ -62,7 +62,7 @@ If you prefer setting up the virtual environment yourself instead of using the s
 ```bash
 uv venv --python 3.9 .venv
 uv pip install -r requirements.txt
-uv run python CarbonXS_GUI.py
+uv run python src/CarbonXS_GUI.py
 ```
 
 ### Option B: Standard Python `venv` + `pip`
@@ -81,7 +81,7 @@ Then install dependencies and launch:
 
 ```bash
 pip install -r requirements.txt
-python CarbonXS_GUI.py
+python src/CarbonXS_GUI.py
 ```
 
 ### Core Dependencies

@@ -20,7 +20,7 @@ try {
     }
 
     Write-Host "Launching CarbonXS GUI..." -ForegroundColor Cyan
-    uv run python CarbonXS_GUI.py
+    uv run python src\CarbonXS_GUI.py
 } finally {
     Pop-Location
 }

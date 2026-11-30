@@ -4,10 +4,10 @@ import numpy as np
 import sys
 import os
 
-# Add parent directory to path to import legacy modules
+# Add src directory to path to import core and fitting modules
 # This assumes the app is run from the root directory or carbonxs_web is in python path
-# But to be safe we add the root directory relative to this file
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+# But to be safe we add the src directory relative to this file
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../../src")))
 
 from carbonxs_core import CarbonXSModel
 from carbonxs_fit import CarbonXSFit

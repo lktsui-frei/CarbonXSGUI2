@@ -4,8 +4,8 @@ import sys
 import os
 import matplotlib.pyplot as plt
 
-# Ensure parent directory is in path
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+# Ensure src directory is in path
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../src")))
 
 from carbonxs_core import CarbonXSModel
 from carbonxs_fit import CarbonXSFit
