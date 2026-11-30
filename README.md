@@ -52,10 +52,28 @@ uv venv --python 3.9
 
 # Install dependencies
 uv pip install -r requirements.txt
+```
 
-# Run the application
+### Verify Installation
+
+After installing dependencies, run:
+
+```bash
+uv run pytest tests/test_installation.py -v
+```
+
+This checks that all required packages (`numpy`, `scipy`, `matplotlib`, `PySide6`, `ujson`, `appdirs`, and internal modules) are installed and importable. To run the full test suite:
+
+```bash
+uv run pytest -v
+```
+
+### Run the application
+
+```bash
 uv run python CarbonXS_GUI.py
 ```
+
 
 ### Alternative: Virtual Environment (venv)
 
@@ -79,20 +97,6 @@ pip install -r requirements.txt
 
 **Note:** On some Linux systems, older Qt versions may have system library dependencies. If you encounter any import errors, ensure your system has the required Qt dependencies installed.
 
-### Verify Installation
-
-After installing dependencies, run:
-
-```bash
-uv run pytest tests/test_installation.py -v
-```
-
-This checks that all required packages (`numpy`, `scipy`, `matplotlib`, `PySide6`, `ujson`, `appdirs`, and internal modules) are installed and importable. To run the full test suite:
-
-```bash
-uv run pytest -v
-```
-
 ## Documentation
 
 Full documentation is available in the [docs/](docs/README.md) folder:
@@ -101,12 +105,6 @@ Full documentation is available in the [docs/](docs/README.md) folder:
 - [Installation Guide](docs/installation.md)
 - [User Tutorial](docs/tutorial.md)
 - [References & Credits](docs/references.md)
-
-## Running the Application
-
-```bash
-python CarbonXS_GUI.py
-```
 
 ## Example Data
 
