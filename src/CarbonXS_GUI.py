@@ -14,8 +14,11 @@ from matplotlib.gridspec import GridSpec
 
 import matplotlib.font_manager as fm
 
+# Resolve repository root (parent of src/) for assets like fonts/, icons/, config/, examples/
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 # Set fonts to support non-ASCII characters (like CJK)
-font_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'OpenSans-VariableFont_wdth,wght.ttf')
+font_path = os.path.join(PROJECT_ROOT, 'fonts', 'OpenSans-VariableFont_wdth,wght.ttf')
 if os.path.exists(font_path):
     fm.fontManager.addfont(font_path)
 
@@ -47,7 +50,7 @@ if hasattr(sys, 'frozen') and sys.platform == 'darwin':
     print("Detected a frozen application and extracting the appropriate file directory format")
     base_directory = os.path.join(os.path.dirname(sys.executable))
 else:
-    base_directory = '.'
+    base_directory = PROJECT_ROOT
 
 
 user_data_directory = appdirs.user_data_dir("CarbonXS_GUI")

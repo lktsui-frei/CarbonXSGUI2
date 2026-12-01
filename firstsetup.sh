@@ -46,7 +46,7 @@ if uv run python tests/test_installation.py; then
     echo ""
     
     # Launch the GUI
-    uv run python CarbonXS_GUI.py
+    uv run python src/CarbonXS_GUI.py
 else
     echo ""
     echo "ERROR: Installation verification failed"

@@ -71,7 +71,7 @@ uv run pytest -v
 ### Run the application
 
 ```bash
-uv run python CarbonXS_GUI.py
+uv run python src/CarbonXS_GUI.py
 ```
 
 
@@ -155,13 +155,15 @@ uv run pytest -v
 
 ```
 carbon_xs_gui_2/
-├── CarbonXS_GUI.py          # Main GUI application
-├── carbonxs_core.py         # Core calculation engine (ported from Fortran)
-├── carbonxs_fit.py          # Fitting engine using scipy
-├── qt_compat.py             # PySide6 compatibility layer
-├── scalable_mw.py           # Auto-generated Qt UI file
-├── text_file_viewer.py      # Auto-generated Qt dialog
-├── data_io.py               # Data import/export utilities
+├── src/
+│   ├── CarbonXS_GUI.py      # Main GUI application
+│   ├── carbonxs_core.py     # Core calculation engine (ported from Fortran)
+│   ├── carbonxs_fit.py      # Fitting engine using scipy
+│   ├── qt_compat.py         # PySide6 compatibility layer
+│   ├── scalable_mw.py       # Auto-generated Qt UI file
+│   ├── text_file_viewer.py  # Auto-generated Qt dialog
+│   ├── data_io.py           # Data import/export utilities
+│   └── logging_utils.py     # Fitting log utilities
 ├── requirements.txt         # Python dependencies
 ├── examples/                # Example data files
 ├── tests/                   # Automated pytest verification & regression suite

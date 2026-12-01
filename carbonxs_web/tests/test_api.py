@@ -4,8 +4,9 @@ import numpy as np
 import sys
 import os
 
-# Ensure parent directory is in path for imports if running pytest from here
+# Ensure project root and src/ are in path for imports if running pytest from here
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../../src")))
 
 client = TestClient(app)
 
